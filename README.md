@@ -15,7 +15,7 @@ This is a fork of the original Django Improved Permissions package [here](https:
 
 | Package version | Django           | Python      |
 |-----------------|------------------|-------------|
-| 0.3.x (this fork) | 4.2 LTS, 5.2 LTS (best-effort 6.0) | 3.10 – 3.13 |
+| 0.3.x (this fork) | 4.2 LTS, 5.2 LTS, 6.0, 6.1 | 3.10 – 3.13 |
 | 0.2.x (and prior) | 2.0 – 3.x        | 3.6+        |
 
 ---
