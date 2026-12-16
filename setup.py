@@ -11,7 +11,7 @@ os.chdir(os.path.normpath(os.path.join(os.path.abspath(__file__), os.pardir)))
 
 setup(
     name='django-improved-permissions',
-    version='0.3.0',
+    version='0.3.1',
     packages=[
         'improved_permissions',
         'improved_permissions.migrations',
@@ -27,13 +27,15 @@ setup(
     author_email='engineering@plutobio.com',
     python_requires='>=3.10',
     install_requires=[
-        'Django>=4.2,<6.1',
+        'Django>=4.2,<6.2',
     ],
     classifiers=[
         'Environment :: Web Environment',
         'Framework :: Django',
         'Framework :: Django :: 4.2',
         'Framework :: Django :: 5.2',
+        'Framework :: Django :: 6.0',
+        'Framework :: Django :: 6.1',
         'Intended Audience :: Developers',
         'License :: OSI Approved :: MIT License',
         'Operating System :: OS Independent',
